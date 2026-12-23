@@ -1,0 +1,217 @@
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+The MIT License
+
+fflate - Copyright (c) 2020 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+// Referred to the original Industrial Light & Magic OpenEXR implementation and the TinyEXR / Syoyo Fujita
+// implementation, so I have preserved their copyright notices.
+
+// /*
+// Copyright (c) 2014 - 2017, Syoyo Fujita
+// All rights reserved.
+
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are met:
+//     * Redistributions of source code must retain the above copyright
+//       notice, this list of conditions and the following disclaimer.
+//     * Redistributions in binary form must reproduce the above copyright
+//       notice, this list of conditions and the following disclaimer in the
+//       documentation and/or other materials provided with the distribution.
+//     * Neither the name of the Syoyo Fujita nor the
+//       names of its contributors may be used to endorse or promote products
+//       derived from this software without specific prior written permission.
+
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+// ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+// WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+// DISCLAIMED. IN NO EVENT SHALL <COPYRIGHT HOLDER> BE LIABLE FOR ANY
+// DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+// (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+// LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+// ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+// SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+// */
+
+// // TinyEXR contains some OpenEXR code, which is licensed under ------------
+
+// ///////////////////////////////////////////////////////////////////////////
+// //
+// // Copyright (c) 2002, Industrial Light & Magic, a division of Lucas
+// // Digital Ltd. LLC
+// //
+// // All rights reserved.
+// //
+// // Redistribution and use in source and binary forms, with or without
+// // modification, are permitted provided that the following conditions are
+// // met:
+// // *       Redistributions of source code must retain the above copyright
+// // notice, this list of conditions and the following disclaimer.
+// // *       Redistributions in binary form must reproduce the above
+// // copyright notice, this list of conditions and the following disclaimer
+// // in the documentation and/or other materials provided with the
+// // distribution.
+// // *       Neither the name of Industrial Light & Magic nor the names of
+// // its contributors may be used to endorse or promote products derived
+// // from this software without specific prior written permission.
+// //
+// // THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// // "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// // LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// // A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// // OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// // SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// // LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// // DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// // THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// // (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// // OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+// //
+// ///////////////////////////////////////////////////////////////////////////
+
+// // End of OpenEXR license -------------------------------------------------
+Studio and sunset environment maps by Greg Zaal / Poly Haven, CC0, distributed with Blender.
+
+Poly Haven CC0 1.0 assets used in the circuit and Port Aurora
+Aerial Grass Rock, https://polyhaven.com/a/aerial_grass_rock
+Sparse Grass, https://polyhaven.com/a/sparse_grass
+Alps Field by Andreas Mischok, https://polyhaven.com/a/alps_field
+Road Damaged Clean, https://polyhaven.com/a/road_damaged_clean
+Concrete, https://polyhaven.com/a/concrete
+Grass Path 2, https://polyhaven.com/a/grass_path_2
+Grass Ground, https://polyhaven.com/a/grass_ground
+Leafy Grass, https://polyhaven.com/a/leafy_grass
+Fir Tree 01, https://polyhaven.com/a/fir_tree_01
+Fir Sapling Medium, https://polyhaven.com/a/fir_sapling_medium
+Tree Small 02, https://polyhaven.com/a/tree_small_02
+
+Poly Haven CC0 1.0 surface scans
+Rock Face 03, https://polyhaven.com/a/rock_face_03
+Forest Ground 04, https://polyhaven.com/a/forest_ground_04
+Gravelly Sand, https://polyhaven.com/a/gravelly_sand
+
+Sierra Circuit • Sound credits
+ThePetrolHeart — Porsche 911 (991) Carrera S PSE sound
+https://www.youtube.com/watch?v=dIqHpt2gySA
+https://commons.wikimedia.org/wiki/File:Porsche_991_-_engine_and_exhaust_sound_(YouTube_dIqHpt2gySA).opus
+Start, idle and overrun samples trimmed, filtered, retimed and looped under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+John64 — 2006 Porsche Cayman S engine sound
+https://commons.wikimedia.org/wiki/File:2006_Porsche_Cayman_S_engine_sound.wav
+Acceleration recording filtered, segmented, pitch-tracked and looped. These adapted samples remain CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+CC0 effects trimmed, filtered and remixed from Freesound (https://creativecommons.org/publicdomain/zero/1.0/)
+egomassive — Tire and Glass https://freesound.org/people/egomassive/sounds/536769/ and https://freesound.org/people/egomassive/sounds/536763/
+LukaCafuka — Distant car tire screeching https://freesound.org/people/LukaCafuka/sounds/752837/
+felix.blume — Car driving on asphalt https://freesound.org/people/felix.blume/sounds/685074/
+Mihacappy — gearselect https://freesound.org/people/Mihacappy/sounds/827343/
+craigsmith — S36-09 Metal foley for car crash https://freesound.org/people/craigsmith/sounds/675475/
+fiezewarthog — 265.wav https://freesound.org/people/fiezewarthog/sounds/504921/
+WavJunction.com — Car Brakes https://freesound.org/people/WavJunction.com/sounds/456764/
+Robo9418 — Various Vehicle Door Sounds https://freesound.org/people/Robo9418/sounds/873238/
+Mihacappy — cardoorslam.wav https://freesound.org/people/Mihacappy/sounds/823813/
+Anthousai — hit - metallic - trailer - metal fender 02 https://freesound.org/people/Anthousai/sounds/406559/
+loganzsound — can_crush https://freesound.org/people/loganzsound/sounds/774232/
+FOSSarts — crushing aluminium can - quick rough - 1 https://freesound.org/people/FOSSarts/sounds/761716/
+taure — metal soft scrape https://freesound.org/people/taure/sounds/341280/
+mhad — tire_rolling_1 https://freesound.org/people/mhad/sounds/390798/
+
+Additional engine and weather recordings from Freesound, CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Performance sounds combine edited, resampled and looped recordings. They interpret the fictional cars.
+
+myeclecticself — GranTurismo, sport mode and launch
+https://freesound.org/people/myeclecticself/sounds/585215/
+kyles — Corvette start and fast pull-away
+https://freesound.org/people/kyles/sounds/637184/
+https://freesound.org/people/kyles/sounds/637181/
+Galarne — Corvette C5 INOX
+https://freesound.org/people/Galarne/sounds/360451/
+TheLittleCrow — Mini Cooper S contact microphones
+https://freesound.org/people/TheLittleCrow/sounds/669623/
+thepodcastdoctor — Honda start and rev
+https://freesound.org/people/thepodcastdoctor/sounds/487553/
+Mihacappy — 412 tailpipe
+https://freesound.org/people/Mihacappy/sounds/871323/
+EwanPenman11 — Turbo spooling and blow off
+https://freesound.org/people/EwanPenman11/sounds/659544/
+OwlStorm — Windscreen wipers in the rain
+https://freesound.org/people/OwlStorm/sounds/541289/
+Borgory — Rain on windshield and roof
+https://freesound.org/people/Borgory/sounds/650775/
+Milkybread — Cars running over puddles
+https://freesound.org/people/Milkybread/sounds/830376/
+felix.blume — Car wheel on a gravel dirt road
+https://freesound.org/people/felix.blume/sounds/685231/
+
+
+Porsche driving demo | Independent fan project
+Unaffiliated with Porsche AG. No endorsement is implied.
+Body adaptations
+The four models below carry Creative Commons Attribution 4.0 in their source metadata.
+https://creativecommons.org/licenses/by/4.0/
+Sourced via Objaverse, Allen Institute for AI. Database attribution under ODC-By 1.0.
+https://objaverse.allenai.org/  https://opendatacommons.org/licenses/by/1-0/
+Changes include mesh selection, orientation, resizing, surface corrections, material replacements, new cabin and wheel assemblies, graphics, tuning and damage support.
+Retain the attribution for the relevant body with any redistributed adaptations.
+
+Porsche 718 Cayman GT4 (blender)
+fewdd (https://sketchfab.com/zh.200.c)
+https://sketchfab.com/3d-models/porsche-718-cayman-gt4-blender-ed3df4f78ebf49f0a1dd3cf850beba4e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+2020 Porsche Taycan
+martin002 (https://sketchfab.com/martin002)
+https://sketchfab.com/3d-models/2020-porsche-taycan-875072396ef541e3b106152e6dea6978
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 918 Spyder
+srush651 (https://sketchfab.com/srush651)
+https://sketchfab.com/3d-models/porsche-918-spyder-a052ffe9832c4197b861c1a947618e46
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 356 (high poly)
+Sergey Egelsky (https://sketchfab.com/egelsky)
+https://sketchfab.com/3d-models/porsche-356-high-poly-6048744a250e44c9bc3081ca1825a907
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+The original olive 911 is the starting point for the SC/RS and Speedster interpretations. The Panamera, Macan and Cayenne bodies are custom builds using photo references. Trims, performance and proportions are approximate. Shared cockpit, generic mechanical parts, and simulated audio. No factory CAD or official driving data. Brand rights and rights to third-party reference photos are separate from the mesh licenses.
